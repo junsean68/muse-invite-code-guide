@@ -1,8 +1,23 @@
 # Muse Invite Code Redeem Guide｜Muse邀请码兑换指南｜Muse邀請碼兌換指南
 
-Updated: 2026-12-24 (Asia/Shanghai) · 13 redeemed, 140 left · 已兑13次，剩140次
+Updated: 2026-12-25 (Asia/Shanghai) · 13 redeemed, 140 left · 已兑13次，剩140次
 
 Guide: https://junsean68.github.io/muse-invite-code-guide/ · 13 languages: English / 简体中文 / 繁體中文 / 日本語 / 한국어 / Español / Português / Deutsch / Français / العربية / עברית / हिन्दी / Bahasa Indonesia
+
+## Codes at a glance / 首屏码表（合计剩140次 · 140 left in total）
+
+| Code 码 | Left 剩次 | Who 谁 |
+|---|---|---|
+| ✅ HZ9HFI | 22 | me 我本人 |
+| ✅ V3YD8P | 28 | dad 爸爸 |
+| ✅ DOB8VF | 29 | mom 妈妈 |
+| ✅ G0K0Y6 | 29 | brother 弟弟 |
+| ✅ 9XMTJ8 | 29 | younger sister 妹妹 |
+| ✅ 0KKMMJ | 3 | older sister 姐姐 |
+
+App path / 应用内路径: Settings > General > Usage > Redeem invite code（设置＞通用＞用量＞兑换邀请码）, within 48 hours of joining / 加入后48小时内。Opening a link does not redeem; enter the code manually. 打开链接不算兑换，必须手动填码。
+
+Disclosure / 利益披露: when you redeem, you and the inviter each get 1 billion tokens, so my family benefits too; you pay me nothing. 你兑换成功后，你和邀请人双方各得10亿词元，我的家人也会受益；不用付费给我。
 
 ## 中文版
 标题：★Muse邀请码真可用剩3-29次★兑换卡住留言我帮看｜一家六口真人｜每日3次维护｜6码任选
@@ -14,6 +29,8 @@ Guide: https://junsean68.github.io/muse-invite-code-guide/ · 13 languages: Engl
 ✅ ★ G0K0Y6 剩29次（弟弟）
 ✅ ★ 9XMTJ8 剩29次（妹妹）
 ✅ ★ 0KKMMJ 剩3次（姐姐）
+
+合计剩140次（姐姐0KKMMJ剩3次）。利益披露：你兑换成功后，你和邀请人双方各得10亿词元，我的家人也会受益；不用付费给我。
 
 一家六口真人分享，家人同意由我统一代发。每日3次维护更新剩余次数：有人用就改，满了就标❌，不让你白试。已兑13次。
 
@@ -44,6 +61,8 @@ Subtitle (first body line, not a short field): Redeem guide: missing entry / age
 ✅ ★ 9XMTJ8 29 left (younger sister)
 ✅ ★ 0KKMMJ 3 left (older sister)
 
+140 left in total (older sister 0KKMMJ: 3 left). Disclosure: when you redeem, you and the inviter each get 1 billion tokens, so my family benefits too; you pay me nothing.
+
 A real family of six sharing with consent, posted and maintained by me. Updated 3 times daily: counts change when used, full codes marked ❌, so you never waste a try. 13 redeemed so far.
 
 Steps:
@@ -59,7 +78,7 @@ Stuck?
 - Region not available / waitlist: make sure account region matches where you are; the waitlist page has no redeem entry. Comment and I'll help you check.
 - Invalid code: use a ✅ code only, copy without spaces or ★.
 
-Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll update the count. Comments checked daily at 18:00/02:00/10:00 (US Eastern example; replace with the posting region's local times).
+Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll update the count. Comments checked daily at 18:00/02:00/10:00.
 
 ## 繁體中文版（台灣）
 標題：★Muse邀請碼真可用剩3-29次★兌換卡住留言我幫看｜一家六口真人｜每日3次維護｜6碼任選
@@ -71,6 +90,8 @@ Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll up
 ✅ ★ G0K0Y6 剩29次（弟弟）
 ✅ ★ 9XMTJ8 剩29次（妹妹）
 ✅ ★ 0KKMMJ 剩3次（姐姐）
+
+合計剩140次（姐姐0KKMMJ剩3次）。利益揭露：你兌換成功後，你和邀請人雙方各得10億詞元，我的家人也會受益；不用付費給我。
 
 一家六口真人分享，家人同意由我統一代發。每日3次維護更新剩餘次數：有人用就改，滿了就標❌，不讓你白試。已兌13次。
 
@@ -99,6 +120,8 @@ Family of 6 Muse invite codes, pick any ✅ code, older sister ✅ 3 left, updat
 ✅ G0K0Y6 残り29回（弟）
 ✅ 9XMTJ8 残り29回（妹）
 ✅ 0KKMMJ 残り3回（姉）
+
+合計残り140回（姉0KKMMJは残り3回）。開示：交換するとあなたと招待者の両方が10億トークンを受け取り、私の家族も利益を得ます。私への支払いは不要です。
 
 交換で困ったらコメントしてください、手伝います。使ったらどのコードかコメントしてください、回数を更新します。
 家族6人の実在で、家族の同意を得て私がまとめて投稿しています。
@@ -130,6 +153,8 @@ Family of 6 Muse invite codes, pick any ✅ code, older sister ✅ 3 left, updat
 ✅ 9XMTJ8 29회 남음 (여동생)
 ✅ 0KKMMJ 3회 남음 (누나/언니)
 
+총 140회 남음 (누나/언니 0KKMMJ 3회 남음). 고지: 교환하면 본인과 초대자 모두 10억 토큰을 받아 제 가족도 혜택을 받습니다. 저에게 지불할 것은 없습니다.
+
 교환이 막히면 댓글 주세요, 도와드릴게요. 사용하셨으면 어떤 코드인지 댓글로 알려 주세요, 횟수를 업데이트하겠습니다.
 실제 가족 6명이며, 가족 동의하에 제가 일괄 게시합니다.
 남은 횟수는 매일 3회 업데이트하고 댓글은 매일 08:00/16:00/00:00에 확인합니다. 사용되면 수정하고 가득 차면 ❌ 사용하지 마세요로 표시하니 헛시도하거나 헛되이 기다릴 일이 없습니다.
@@ -159,6 +184,8 @@ Título: ★Códigos de invitación de Muse que sí funcionan, quedan 3-29★ ¿
 ✅ G0K0Y6 quedan 29 (hermano menor)
 ✅ 9XMTJ8 quedan 29 (hermana menor)
 ✅ 0KKMMJ quedan 3 (hermana mayor)
+
+140 en total (hermana mayor 0KKMMJ: quedan 3). Divulgación: al canjear, tú y quien invita reciben 1.000 millones de tokens cada uno, así que mi familia también se beneficia; no me pagas nada.
 
 ¿Te atascas al canjear? Comenta y te ayudo. ¿Usaste uno? Comenta qué código y actualizo el conteo.
 Una familia real de seis; mi familia aceptó que yo lo publique y lo mantenga por todos.
@@ -190,6 +217,8 @@ Título: ★Códigos de convite do Muse que funcionam, restam 3-29★ Travou no 
 ✅ 9XMTJ8 restam 29 (irmã mais nova)
 ✅ 0KKMMJ restam 3 (irmã mais velha)
 
+140 no total (irmã mais velha 0KKMMJ: restam 3). Divulgação: ao resgatar, você e quem convida recebem 1 bilhão de tokens cada, então minha família também se beneficia; você não me paga nada.
+
 Travou no resgate? Comente que eu ajudo. Usou um? Comente qual código e atualizo a contagem.
 Uma família real de seis; minha família concordou que eu publique e mantenha tudo por todos.
 Atualizo os usos restantes 3 vezes ao dia e verifico os comentários às 23:00/07:00/15:00; se for usado corrijo e se lotar marco ❌ não use, para você não tentar nem esperar em vão.
@@ -220,10 +249,12 @@ Titel: ★Muse Einladungscodes, die wirklich funktionieren, 3-29 übrig★ Beim 
 ✅ 9XMTJ8 29 übrig (jüngere Schwester)
 ✅ 0KKMMJ 3 übrig (ältere Schwester)
 
+Insgesamt 140 übrig (ältere Schwester 0KKMMJ: 3 übrig). Offenlegung: Beim Einlösen erhalten du und der Einladende je 1 Milliarde Tokens, meine Familie profitiert also auch; du zahlst mir nichts.
+
 Beim Einlösen festgefahren? Kommentiere, ich helfe. Einen benutzt? Kommentiere, welchen Code, und ich aktualisiere die Zahl.
 Eine echte sechsköpfige Familie; meine Familie ist einverstanden, dass ich alles für alle poste und pflege.
 Ich aktualisiere die Restnutzungen 3-mal täglich und prüfe Kommentare um 00:00/08:00/16:00; wird einer genutzt, korrigiere ich ihn, ist er voll, markiere ich ihn ❌ nicht verwenden, damit du nicht umsonst probierst oder wartest.
-Wähle einen der 5 ✅ Codes und kopiere ihn.
+Wähle einen der 6 ✅ Codes und kopiere ihn.
 
 1. Kopiere einen ✅ Code oben
 2. Tritt Muse bei (innerhalb von 48 Stunden nach dem Beitritt einlösen)
@@ -249,6 +280,8 @@ Titre : ★Codes d'invitation Muse qui fonctionnent vraiment, 3-29 restantes★ 
 ✅ G0K0Y6 29 restantes (petit frère)
 ✅ 9XMTJ8 29 restantes (petite sœur)
 ✅ 0KKMMJ 3 restantes (grande sœur)
+
+140 au total (grande sœur 0KKMMJ : 3 restantes). Divulgation : en échangeant, vous et l'invitant recevez chacun 1 milliard de tokens, ma famille en bénéficie donc aussi ; vous ne me payez rien.
 
 Bloqué à l'échange ? Commentez, je vous aide. Vous en avez utilisé un ? Commentez lequel et je mets à jour le compteur.
 Une vraie famille de six ; ma famille a accepté que je publie et maintienne tout pour tout le monde.
@@ -280,10 +313,12 @@ En cas de blocage:
 ✅ 9XMTJ8 تبقى 29 (الأخت الصغرى)
 ✅ 0KKMMJ تبقى 3 (الأخت الكبرى)
 
+المجموع المتبقي 140 (الأخت الكبرى 0KKMMJ: تبقى 3). إفصاح: عند الاسترداد تحصل أنت والداعي على مليار رمز لكل منكما، فتستفيد عائلتي أيضًا؛ لا تدفع لي شيئًا.
+
 علق الاسترداد؟ علّق وسأساعدك. استخدمت واحدًا؟ علّق أيّ رمز استخدمت وسأحدّث العدد.
 عائلة حقيقية من ستة أفراد، ووافقت عائلتي على أن أنشر وأتابع كل شيء عن الجميع.
 أحدّث المرات المتبقية 3 مرات يوميًا وأتحقق من التعليقات في 03:00/11:00/19:00؛ إذا استُخدم صححته، وإذا امتلأ علّمته ❌ لا تستخدمه، حتى لا تجرّب أو تنتظر عبثًا.
-اختر أيًّا من رموز ✅ الخمسة وانسخه.
+اختر أيًّا من رموز ✅ الستة وانسخه.
 
 1. انسخ أي رمز ✅ أعلاه
 2. انضم إلى Muse (الاسترداد خلال 48 ساعة من الانضمام)
@@ -310,10 +345,12 @@ En cas de blocage:
 ✅ 9XMTJ8 נותרו 29 (אחות צעירה)
 ✅ 0KKMMJ נותרו 3 (אחות בכורה)
 
+סך הכול נותרו 140 (אחות בכורה 0KKMMJ: נותרו 3). גילוי: במימוש אתה והמזמין מקבלים כל אחד מיליארד טוקנים, כך שגם משפחתי מרוויחה; אינך משלם לי דבר.
+
 נתקעתם במימוש? הגיבו ואעזור. השתמשתם באחד? הגיבו באיזה קוד ואעדכן את הספירה.
 משפחה אמיתית של שישה; המשפחה שלי הסכימה שאעלה ואתחזק הכל עבור כולם.
 אני מעדכן את השימושים הנותרים 3 פעמים ביום ובודק תגובות ב-01:00/09:00/17:00; שומש - אתקן, מלא - אסמן ❌ אל תשתמשו, כדי שלא תנסו או תחכו לשווא.
-בחרו אחד מ-5 קודי ✅ והעתיקו אותו.
+בחרו אחד מ-6 קודי ✅ והעתיקו אותו.
 
 1. העתיקו קוד ✅ כלשהו למעלה
 2. הצטרפו ל-Muse (מימוש תוך 48 שעות מההצטרפות)
@@ -340,10 +377,12 @@ En cas de blocage:
 ✅ 9XMTJ8 29 बचे (छोटी बहन)
 ✅ 0KKMMJ 3 बचे (बड़ी बहन)
 
+कुल 140 बचे (बड़ी बहन 0KKMMJ: 3 बचे)। खुलासा: रिडीम करने पर आपको और आमंत्रित करने वाले को 1-1 अरब टोकन मिलते हैं, यानी मेरे परिवार को भी लाभ होता है; आपको मुझे कुछ नहीं देना है।
+
 रिडीम में अटके? कमेंट करें, मैं मदद करूँगा। एक इस्तेमाल किया? कमेंट में बताइए कौन सा कोड, गिनती अपडेट कर दूँगा।
 छह लोगों का असली परिवार; मेरे परिवार ने सहमति दी है कि मैं सबके लिए पोस्ट और देखभाल करूँ।
 बचे उपयोग रोज़ 3 बार अपडेट करता हूँ और कमेंट रोज़ 04:30/12:30/20:30 पर देखता हूँ; इस्तेमाल हुआ तो सुधारूँगा, भर गया तो ❌ इस्तेमाल न करें लिखूँगा, ताकि आप बेकार कोशिश या इंतज़ार न करें।
-5 ✅ कोडों में से कोई एक चुनकर कॉपी करें।
+6 ✅ कोडों में से कोई एक चुनकर कॉपी करें।
 
 1. ऊपर का कोई ✅ कोड कॉपी करें
 2. Muse से जुड़ें (जुड़ने के 48 घंटे के भीतर रिडीम करें)
@@ -370,6 +409,8 @@ Judul: ★Kode undangan Muse yang benar-benar bisa dipakai, tersisa 3-29★ Mace
 ✅ 9XMTJ8 tersisa 29 (adik perempuan)
 ✅ 0KKMMJ tersisa 3 (kakak perempuan)
 
+Total tersisa 140 (kakak perempuan 0KKMMJ: tersisa 3). Pengungkapan: saat menukar, Anda dan pengundang masing-masing mendapat 1 miliar token, jadi keluarga saya juga diuntungkan; Anda tidak membayar apa pun kepada saya.
+
 Macet saat menukar? Komentar, saya bantu. Sudah memakai satu? Komentar kode yang mana, saya perbarui hitungannya.
 Keluarga sungguhan beranggotakan enam; keluarga saya setuju saya memposting dan merawat semuanya untuk semua orang.
 Sisa penggunaan saya perbarui 3 kali sehari dan komentar saya periksa pukul 06:00/14:00/22:00; terpakai saya perbaiki, penuh saya tandai ❌ jangan dipakai, agar Anda tidak mencoba atau menunggu sia-sia.
@@ -389,7 +430,16 @@ Jika macet:
 - Wilayah tidak tersedia / daftar tunggu Periksa wilayah akun sesuai dengan lokasi Anda; halaman tunggu tidak punya opsi penukaran.
 - Apakah membuka tautan menukar kode? Tidak. Kode harus dimasukkan manual. Satu akun, satu penukaran.
 - Kode tampil tidak valid Gunakan hanya kode ✅, salin tanpa spasi atau ★. Kode ❌ penuh, jangan dipakai.
+
+## FAQ / 常见问题
+- Where do I redeem? Settings > General > Usage > Redeem invite code, within 48 hours of joining. 邀请码在哪兑换？设置＞通用＞用量＞兑换邀请码，加入后48小时内。
+- Does opening a link redeem it? No, enter the code manually; one account, one redemption. 打开链接算兑换吗？不算，必须手动填码；一个账号只能兑换一次。
+- Who benefits? Both sides: you and the inviter each get 1 billion tokens. My family benefits too; you pay me nothing. 谁受益？双方各得10亿词元，我的家人也会受益；不用付费给我。
+- How many are left? 140 in total: 22/28/29/29/29, older sister 0KKMMJ 3 left. 还剩多少？合计140次：22/28/29/29/29，姐姐0KKMMJ剩3次。
+- No entry / verification stuck / region waitlist / invalid code? See your language section above; comment where you are stuck and I'll help. 找不到入口/验证卡住/地区候补/码无效？看上面你的语言段，留言卡在哪一步，我帮你看。
+
 ## 更新日志 / Update log
+- 2026-12-25: First-screen code table, App path, per-language totals (140) and benefit disclosure, FAQ, sitemap.xml, robots.txt, expanded llms.txt. Counts unchanged: 22/28/29/29/29, older sister 0KKMMJ 3 left, 140 left. 首屏码表、应用内路径、逐语种合计140与利益披露、问答、站点地图与爬虫规则补齐；次数不变。
 - 2026-12-23: Guide expanded to 13 languages (added 日本語/한국어/Español/Português/Deutsch/Français/العربية/עברית/हिन्दी/Bahasa Indonesia). Counts unchanged, 140 left. 指南扩为13种语言，次数不变，剩140。
 - 2026-12-23: Guide published. Counts: 22/28/29/29/29 left, older sister 3 left. 13 redeemed, 140 left. 指南发布；剩次22/28/29/29/29，姐姐剩3次；已兑13，剩140。
 - 2026-12-22: Counts verified by family invite pages. 13 redeemed, 140 left. 家人邀请页核对次数，已兑13，剩140。

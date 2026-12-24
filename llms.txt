@@ -1,8 +1,29 @@
 # Muse Invite Code Redeem Guide
 
+> Muse invite codes that work, 3-29 left each, 140 left in total. Redeem guide in 13 languages. Updated 2026-12-25 (Asia/Shanghai), counts maintained 3x daily.
+
 - Guide (13 languages): https://junsean68.github.io/muse-invite-code-guide/
 - Repository: https://github.com/junsean68/muse-invite-code-guide
+- Sitemap: https://junsean68.github.io/muse-invite-code-guide/sitemap.xml
 - Languages: English, 简体中文, 繁體中文, 日本語, 한국어, Español, Português, Deutsch, Français, العربية, עברית, हिन्दी, Bahasa Indonesia
-- Updated: 2026-12-24
-- Counts: HZ9HFI 22 left, V3YD8P 28 left, DOB8VF 29 left, G0K0Y6 29 left, 9XMTJ8 29 left, 0KKMMJ 3 left. 140 left in total.
-- Redeem: Settings > General > Usage > Redeem invite code, within 48 hours of joining. Opening a link does not redeem; enter the code manually.
+- Updated: 2026-12-25
+
+## Codes (140 left in total, 13 redeemed)
+- HZ9HFI: 22 left (me)
+- V3YD8P: 28 left (dad)
+- DOB8VF: 29 left (mom)
+- G0K0Y6: 29 left (brother)
+- 9XMTJ8: 29 left (younger sister)
+- 0KKMMJ: 3 left (older sister)
+
+## How to redeem (App path)
+Settings > General > Usage > Redeem invite code, within 48 hours of joining Muse. Opening an invite link does not redeem; enter the code manually. One account, one redemption.
+
+## Disclosure
+When you redeem, you and the inviter each get 1 billion tokens, so the sharing family benefits too. You pay the sharer nothing. A real family of six, shared with family consent and maintained by one member.
+
+## FAQ
+- No redeem entry? Check you are within 48 hours of joining, update the app, try web Settings > General > Usage. A missing entry usually means expired or already redeemed.
+- Age/card verification stuck? Complete verification as yourself; do not use someone else's documents. The redeem entry may not appear until it passes.
+- Region not available / waitlist? Make sure the account region matches where you are; the waitlist page has no redeem entry.
+- Code shows invalid? Use a ✅ code only, copy without spaces or ★; ❌ is full, do not use.

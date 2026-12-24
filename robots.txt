@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://junsean68.github.io/muse-invite-code-guide/sitemap.xml

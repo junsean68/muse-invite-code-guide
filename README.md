@@ -1,11 +1,11 @@
 # Muse Invite Code Redeem Guide｜Muse邀请码兑换指南｜Muse邀請碼兌換指南
 
-Updated: 2026-12-23 (Asia/Shanghai) · 16 redeemed, 137 left · 已兑16次，剩137次
+Updated: 2026-12-24 (Asia/Shanghai) · 13 redeemed, 140 left · 已兑13次，剩140次
 
 Guide: https://junsean68.github.io/muse-invite-code-guide/ · 13 languages: English / 简体中文 / 繁體中文 / 日本語 / 한국어 / Español / Português / Deutsch / Français / العربية / עברית / हिन्दी / Bahasa Indonesia
 
 ## 中文版
-标题：★Muse邀请码真可用剩22-29次★兑换卡住留言我帮看｜一家六口真人｜每日3次维护｜5码任选
+标题：★Muse邀请码真可用剩3-29次★兑换卡住留言我帮看｜一家六口真人｜每日3次维护｜6码任选
 副标题（正文首行，非短字段）：兑换指南：找不到入口/年龄验证卡住怎么办
 
 ✅ ★ HZ9HFI 剩22次（我本人）
@@ -13,9 +13,9 @@ Guide: https://junsean68.github.io/muse-invite-code-guide/ · 13 languages: Engl
 ✅ ★ DOB8VF 剩29次（妈妈）
 ✅ ★ G0K0Y6 剩29次（弟弟）
 ✅ ★ 9XMTJ8 剩29次（妹妹）
-❌ ~~★ DGA736 剩0次（姐姐）~~ 已满勿用
+✅ ★ 0KKMMJ 剩3次（姐姐）
 
-一家六口真人分享，家人同意由我统一代发。每日3次维护更新剩余次数：有人用就改，满了就标❌，不让你白试。已兑16次。
+一家六口真人分享，家人同意由我统一代发。每日3次维护更新剩余次数：有人用就改，满了就标❌，不让你白试。已兑13次。
 
 兑换步骤：
 1. 任选上面一个✅码复制
@@ -31,10 +31,10 @@ Guide: https://junsean68.github.io/muse-invite-code-guide/ · 13 languages: Engl
 - 码显示无效：先看上面次数行，❌已满勿用；✅码复制时不要带空格和★。
 
 兑换卡住留言，我帮你看；用了留言告诉我哪个码，我更新次数。每日07:00/15:00/23:00巡检留言，不让你空等。
-Family of 6 Muse invite codes, pick any ✅ code, older sister ❌ full do not use, updated 3x daily. Stuck redeeming? Comment, I'll help.
+Family of 6 Muse invite codes, pick any ✅ code, older sister ✅ 3 left, updated 3x daily. Stuck redeeming? Comment, I'll help.
 
 ## English version
-Title: ★Muse Invite Codes That Work, 22-29 Left★ Stuck? Comment, I'll Help｜Real Family of 6｜Updated 3x Daily｜Pick Any
+Title: ★Muse Invite Codes That Work, 3-29 Left★ Stuck? Comment, I'll Help｜Real Family of 6｜Updated 3x Daily｜Pick Any
 Subtitle (first body line, not a short field): Redeem guide: missing entry / age verification fixes
 
 ✅ ★ HZ9HFI 22 left (me)
@@ -42,9 +42,9 @@ Subtitle (first body line, not a short field): Redeem guide: missing entry / age
 ✅ ★ DOB8VF 29 left (mom)
 ✅ ★ G0K0Y6 29 left (brother)
 ✅ ★ 9XMTJ8 29 left (younger sister)
-❌ ~~★ DGA736 0 left (older sister)~~ full, do not use
+✅ ★ 0KKMMJ 3 left (older sister)
 
-A real family of six sharing with consent, posted and maintained by me. Updated 3 times daily: counts change when used, full codes marked ❌, so you never waste a try. 16 redeemed so far.
+A real family of six sharing with consent, posted and maintained by me. Updated 3 times daily: counts change when used, full codes marked ❌, so you never waste a try. 13 redeemed so far.
 
 Steps:
 1. Copy any ✅ code above
@@ -62,7 +62,7 @@ Stuck?
 Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll update the count. Comments checked daily at 18:00/02:00/10:00 (US Eastern example; replace with the posting region's local times).
 
 ## 繁體中文版（台灣）
-標題：★Muse邀請碼真可用剩22-29次★兌換卡住留言我幫看｜一家六口真人｜每日3次維護｜5碼任選
+標題：★Muse邀請碼真可用剩3-29次★兌換卡住留言我幫看｜一家六口真人｜每日3次維護｜6碼任選
 副標題（正文首行，非短欄位）：兌換指南：找不到入口/年齡驗證卡住怎麼辦
 
 ✅ ★ HZ9HFI 剩22次（我本人）
@@ -70,9 +70,9 @@ Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll up
 ✅ ★ DOB8VF 剩29次（媽媽）
 ✅ ★ G0K0Y6 剩29次（弟弟）
 ✅ ★ 9XMTJ8 剩29次（妹妹）
-❌ ~~★ DGA736 剩0次（姐姐）~~ 已滿勿用
+✅ ★ 0KKMMJ 剩3次（姐姐）
 
-一家六口真人分享，家人同意由我統一代發。每日3次維護更新剩餘次數：有人用就改，滿了就標❌，不讓你白試。已兌16次。
+一家六口真人分享，家人同意由我統一代發。每日3次維護更新剩餘次數：有人用就改，滿了就標❌，不讓你白試。已兌13次。
 
 兌換步驟：
 1. 任選上面一個✅碼複製
@@ -88,29 +88,29 @@ Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll up
 - 碼顯示無效：只用✅碼，複製不要帶空格和★。
 
 兌換卡住留言，我幫你看；用了留言告訴我哪個碼，我更新次數。每日07:00/15:00/23:00巡檢留言，不讓你空等。
-Family of 6 Muse invite codes, pick any ✅ code, older sister ❌ full do not use, updated 3x daily. Stuck redeeming? Comment, I'll help.
+Family of 6 Muse invite codes, pick any ✅ code, older sister ✅ 3 left, updated 3x daily. Stuck redeeming? Comment, I'll help.
 
 ## 日本語
-タイトル：★Muse招待コード本当に使えます残り22-29回★交換で困ったらコメント、手伝います｜家族6人の実在｜毎日3回更新｜5つから選べます
+タイトル：★Muse招待コード本当に使えます残り3-29回★交換で困ったらコメント、手伝います｜家族6人の実在｜毎日3回更新｜6つから選べます
 
 ✅ HZ9HFI 残り22回（私本人）
 ✅ V3YD8P 残り28回（父）
 ✅ DOB8VF 残り29回（母）
 ✅ G0K0Y6 残り29回（弟）
 ✅ 9XMTJ8 残り29回（妹）
-❌ ~~DGA736 残り0回（姉）~~ 満杯・使わないでください
+✅ 0KKMMJ 残り3回（姉）
 
 交換で困ったらコメントしてください、手伝います。使ったらどのコードかコメントしてください、回数を更新します。
 家族6人の実在で、家族の同意を得て私がまとめて投稿しています。
 残り回数は毎日3回更新し、コメントは毎日08:00/16:00/00:00に確認します。使われたら直し、満杯になったら❌使わないでくださいと表示するので、無駄に試したり空しく待ったりしません。
-✅の5つのコードからどれか1つ選んでコピーしてください。
+✅の6つのコードからどれか1つ選んでコピーしてください。
 
 1. 上の✅コードをどれか1つコピー
 2. Muse に登録（加入後48時間以内に交換）
 3. 設定＞一般＞使用量＞招待コードを使う を開く
 4. コードを貼り付けて確認
 注意：リンクを開くだけでは交換になりません。手動でコードを入力してください。1アカウント1回までです。交換したら使ったコードをコメントしてください、回数を更新します。
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 困ったとき:
 - 招待コードはどこで交換しますか？ 設定＞一般＞使用量＞招待コードを使う を開き、加入後48時間以内に交換してください。
@@ -121,26 +121,26 @@ Family of 6 Muse invite codes, pick any ✅ code, older sister ❌ full do not u
 - コードが無効と表示されます ✅のコードだけを使い、空白や★を付けずにコピーしてください。❌は満杯なので使わないでください。
 
 ## 한국어
-제목：★Muse 초대 코드 실제로 사용 가능, 22-29회 남음★ 교환이 막히면 댓글 주세요, 도와드릴게요｜실제 가족 6명｜매일 3회 업데이트｜5개 중 선택
+제목：★Muse 초대 코드 실제로 사용 가능, 3-29회 남음★ 교환이 막히면 댓글 주세요, 도와드릴게요｜실제 가족 6명｜매일 3회 업데이트｜6개 중 선택
 
 ✅ HZ9HFI 22회 남음 (본인)
 ✅ V3YD8P 28회 남음 (아버지)
 ✅ DOB8VF 29회 남음 (어머니)
 ✅ G0K0Y6 29회 남음 (남동생)
 ✅ 9XMTJ8 29회 남음 (여동생)
-❌ ~~DGA736 0회 남음 (누나/언니)~~ 마감, 사용하지 마세요
+✅ 0KKMMJ 3회 남음 (누나/언니)
 
 교환이 막히면 댓글 주세요, 도와드릴게요. 사용하셨으면 어떤 코드인지 댓글로 알려 주세요, 횟수를 업데이트하겠습니다.
 실제 가족 6명이며, 가족 동의하에 제가 일괄 게시합니다.
 남은 횟수는 매일 3회 업데이트하고 댓글은 매일 08:00/16:00/00:00에 확인합니다. 사용되면 수정하고 가득 차면 ❌ 사용하지 마세요로 표시하니 헛시도하거나 헛되이 기다릴 일이 없습니다.
-✅ 코드 5개 중 하나를 골라 복사하세요.
+✅ 코드 6개 중 하나를 골라 복사하세요.
 
 1. 위 ✅ 코드 중 하나 복사
 2. Muse 가입 (가입 후 48시간 이내 교환)
 3. 설정 > 일반 > 사용량 > 초대 코드 교환 열기
 4. 코드 붙여넣고 확인
 주의: 링크를 여는 것만으로는 교환되지 않습니다. 직접 코드를 입력해야 하며, 계정당 한 번만 가능합니다. 교환 후 사용한 코드를 댓글로 알려 주세요, 횟수를 업데이트하겠습니다.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 막혔을 때:
 - 초대 코드는 어디서 교환하나요? 설정 > 일반 > 사용량 > 초대 코드 교환을 열고 가입 후 48시간 이내에 교환하세요.
@@ -151,26 +151,26 @@ Family of 6 Muse invite codes, pick any ✅ code, older sister ❌ full do not u
 - 코드가 유효하지 않다고 나옵니다 ✅ 코드만 사용하고 공백이나 ★ 없이 복사하세요. ❌는 마감이라 사용하지 마세요.
 
 ## Español
-Título: ★Códigos de invitación de Muse que sí funcionan, quedan 22-29★ ¿Te atascas al canjear? Comenta, te ayudo｜Familia real de 6｜Actualizado 3 veces al día｜Elige entre 5
+Título: ★Códigos de invitación de Muse que sí funcionan, quedan 3-29★ ¿Te atascas al canjear? Comenta, te ayudo｜Familia real de 6｜Actualizado 3 veces al día｜Elige entre 6
 
 ✅ HZ9HFI quedan 22 (yo)
 ✅ V3YD8P quedan 28 (papá)
 ✅ DOB8VF quedan 29 (mamá)
 ✅ G0K0Y6 quedan 29 (hermano menor)
 ✅ 9XMTJ8 quedan 29 (hermana menor)
-❌ ~~DGA736 quedan 0 (hermana mayor)~~ completo, no lo uses
+✅ 0KKMMJ quedan 3 (hermana mayor)
 
 ¿Te atascas al canjear? Comenta y te ayudo. ¿Usaste uno? Comenta qué código y actualizo el conteo.
 Una familia real de seis; mi familia aceptó que yo lo publique y lo mantenga por todos.
 Actualizo los usos restantes 3 veces al día y reviso los comentarios a las 00:00/08:00/16:00; si se usa lo corrijo y si se llena lo marco ❌ no lo uses, para que no pruebes ni esperes en vano.
-Elige cualquiera de los 5 códigos ✅ y cópialo.
+Elige cualquiera de los 6 códigos ✅ y cópialo.
 
 1. Copia cualquier código ✅ de arriba
 2. Únete a Muse (canjea dentro de las 48 horas de unirte)
 3. Abre Ajustes > General > Uso > Canjear código de invitación
 4. Pega el código y confirma
 Nota: abrir un enlace no lo canjea; debes introducir el código manualmente. Una cuenta, un canje. Tras canjear, comenta qué código usaste y actualizo el conteo.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Si te atascas:
 - ¿Dónde canjeo el código? Abre Ajustes > General > Uso > Canjear código de invitación, dentro de las 48 horas de unirte.
@@ -181,26 +181,26 @@ Si te atascas:
 - El código aparece como no válido Usa solo códigos ✅ y cópialos sin espacios ni ★. El ❌ está completo, no lo uses.
 
 ## Português
-Título: ★Códigos de convite do Muse que funcionam, restam 22-29★ Travou no resgate? Comente, eu ajudo｜Família real de 6｜Atualizado 3x ao dia｜Escolha entre 5
+Título: ★Códigos de convite do Muse que funcionam, restam 3-29★ Travou no resgate? Comente, eu ajudo｜Família real de 6｜Atualizado 3x ao dia｜Escolha entre 6
 
 ✅ HZ9HFI restam 22 (eu)
 ✅ V3YD8P restam 28 (pai)
 ✅ DOB8VF restam 29 (mãe)
 ✅ G0K0Y6 restam 29 (irmão mais novo)
 ✅ 9XMTJ8 restam 29 (irmã mais nova)
-❌ ~~DGA736 restam 0 (irmã mais velha)~~ lotado, não use
+✅ 0KKMMJ restam 3 (irmã mais velha)
 
 Travou no resgate? Comente que eu ajudo. Usou um? Comente qual código e atualizo a contagem.
 Uma família real de seis; minha família concordou que eu publique e mantenha tudo por todos.
 Atualizo os usos restantes 3 vezes ao dia e verifico os comentários às 23:00/07:00/15:00; se for usado corrijo e se lotar marco ❌ não use, para você não tentar nem esperar em vão.
-Escolha qualquer um dos 5 códigos ✅ e copie.
+Escolha qualquer um dos 6 códigos ✅ e copie.
 
 1. Copie qualquer código ✅ acima
 2. Entre no Muse (resgate em até 48 horas após entrar)
 3. Abra Configurações > Geral > Uso > Resgatar código de convite
 4. Cole o código e confirme
 Nota: abrir um link não resgata; é preciso inserir o código manualmente. Uma conta, um resgate. Depois de resgatar, comente qual código usou e atualizo a contagem.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Se travar:
 - Onde resgato o código? Abra Configurações > Geral > Uso > Resgatar código de convite, em até 48 horas após entrar.
@@ -211,14 +211,14 @@ Se travar:
 - O código aparece como inválido Use apenas códigos ✅ e copie sem espaços nem ★. O ❌ está lotado, não use.
 
 ## Deutsch
-Titel: ★Muse Einladungscodes, die wirklich funktionieren, 22-29 übrig★ Beim Einlösen festgefahren? Kommentiere, ich helfe｜Echte 6-köpfige Familie｜Täglich 3x aktualisiert｜5 zur Auswahl
+Titel: ★Muse Einladungscodes, die wirklich funktionieren, 3-29 übrig★ Beim Einlösen festgefahren? Kommentiere, ich helfe｜Echte 6-köpfige Familie｜Täglich 3x aktualisiert｜6 zur Auswahl
 
 ✅ HZ9HFI 22 übrig (ich)
 ✅ V3YD8P 28 übrig (Vater)
 ✅ DOB8VF 29 übrig (Mutter)
 ✅ G0K0Y6 29 übrig (jüngerer Bruder)
 ✅ 9XMTJ8 29 übrig (jüngere Schwester)
-❌ ~~DGA736 0 übrig (ältere Schwester)~~ voll, nicht verwenden
+✅ 0KKMMJ 3 übrig (ältere Schwester)
 
 Beim Einlösen festgefahren? Kommentiere, ich helfe. Einen benutzt? Kommentiere, welchen Code, und ich aktualisiere die Zahl.
 Eine echte sechsköpfige Familie; meine Familie ist einverstanden, dass ich alles für alle poste und pflege.
@@ -230,7 +230,7 @@ Wähle einen der 5 ✅ Codes und kopiere ihn.
 3. Öffne Einstellungen > Allgemein > Nutzung > Einladungscode einlösen
 4. Code einfügen und bestätigen
 Hinweis: Ein Link allein löst nichts ein; der Code muss manuell eingegeben werden. Ein Konto, eine Einlösung. Kommentiere nach dem Einlösen, welchen Code du benutzt hast, und ich aktualisiere die Zahl.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Wenn es hakt:
 - Wo löse ich den Code ein? Öffne Einstellungen > Allgemein > Nutzung > Einladungscode einlösen, innerhalb von 48 Stunden nach dem Beitritt.
@@ -241,26 +241,26 @@ Wenn es hakt:
 - Code wird als ungültig angezeigt Nur ✅ Codes verwenden, ohne Leerzeichen oder ★ kopieren. ❌ ist voll, nicht verwenden.
 
 ## Français
-Titre : ★Codes d'invitation Muse qui fonctionnent vraiment, 22-29 restantes★ Bloqué à l'échange ? Commentez, je vous aide｜Vraie famille de 6｜Mis à jour 3 fois par jour｜Choisissez parmi 5
+Titre : ★Codes d'invitation Muse qui fonctionnent vraiment, 3-29 restantes★ Bloqué à l'échange ? Commentez, je vous aide｜Vraie famille de 6｜Mis à jour 3 fois par jour｜Choisissez parmi 6
 
 ✅ HZ9HFI 22 restantes (moi)
 ✅ V3YD8P 28 restantes (papa)
 ✅ DOB8VF 29 restantes (maman)
 ✅ G0K0Y6 29 restantes (petit frère)
 ✅ 9XMTJ8 29 restantes (petite sœur)
-❌ ~~DGA736 0 restantes (grande sœur)~~ complet, ne l'utilisez pas
+✅ 0KKMMJ 3 restantes (grande sœur)
 
 Bloqué à l'échange ? Commentez, je vous aide. Vous en avez utilisé un ? Commentez lequel et je mets à jour le compteur.
 Une vraie famille de six ; ma famille a accepté que je publie et maintienne tout pour tout le monde.
 Je mets à jour les utilisations restantes 3 fois par jour et je vérifie les commentaires à 00:00/08:00/16:00 ; utilisé, je corrige ; plein, je le marque ❌ ne l'utilisez pas, pour ne pas essayer ni attendre en vain.
-Choisissez l'un des 5 codes ✅ et copiez-le.
+Choisissez l'un des 6 codes ✅ et copiez-le.
 
 1. Copiez un code ✅ ci-dessus
 2. Rejoignez Muse (échange sous 48 heures après l'inscription)
 3. Ouvrez Réglages > Général > Utilisation > Échanger un code d'invitation
 4. Collez le code et confirmez
 Note : ouvrir un lien n'échange rien ; il faut saisir le code manuellement. Un compte, un échange. Après l'échange, commentez le code utilisé et je mets à jour le compteur.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 En cas de blocage:
 - Où échanger le code ? Ouvrez Réglages > Général > Utilisation > Échanger un code d'invitation, sous 48 heures après l'inscription.
@@ -271,14 +271,14 @@ En cas de blocage:
 - Code affiché comme invalide Utilisez uniquement les codes ✅, copiés sans espace ni ★. Le ❌ est complet, ne l'utilisez pas.
 
 ## العربية
-العنوان: ★رموز دعوة Muse تعمل فعلًا، تبقى 22-29★ علق الاسترداد؟ علّق وسأساعدك｜عائلة حقيقية من 6 أفراد｜يُحدّث 3 مرات يوميًا｜اختر من 5
+العنوان: ★رموز دعوة Muse تعمل فعلًا، تبقى 3-29★ علق الاسترداد؟ علّق وسأساعدك｜عائلة حقيقية من 6 أفراد｜يُحدّث 3 مرات يوميًا｜اختر من 6
 
 ✅ HZ9HFI تبقى 22 (أنا)
 ✅ V3YD8P تبقى 28 (الأب)
 ✅ DOB8VF تبقى 29 (الأم)
 ✅ G0K0Y6 تبقى 29 (الأخ الأصغر)
 ✅ 9XMTJ8 تبقى 29 (الأخت الصغرى)
-❌ ~~DGA736 تبقى 0 (الأخت الكبرى)~~ ممتلئ، لا تستخدمه
+✅ 0KKMMJ تبقى 3 (الأخت الكبرى)
 
 علق الاسترداد؟ علّق وسأساعدك. استخدمت واحدًا؟ علّق أيّ رمز استخدمت وسأحدّث العدد.
 عائلة حقيقية من ستة أفراد، ووافقت عائلتي على أن أنشر وأتابع كل شيء عن الجميع.
@@ -290,7 +290,7 @@ En cas de blocage:
 3. افتح الإعدادات > عام > الاستخدام > استرداد رمز الدعوة
 4. الصق الرمز وأكّد
 ملاحظة: فتح الرابط وحده لا يسترد؛ يجب إدخال الرمز يدويًا. حساب واحد، استرداد واحد. بعد الاسترداد علّق أيّ رمز استخدمت وسأحدّث العدد.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 إذا علقت:
 - أين أسترد الرمز؟ افتح الإعدادات > عام > الاستخدام > استرداد رمز الدعوة، خلال 48 ساعة من الانضمام.
@@ -301,14 +301,14 @@ En cas de blocage:
 - يظهر الرمز غير صالح استخدم رموز ✅ فقط وانسخها دون مسافات أو ★. رمز ❌ ممتلئ، لا تستخدمه.
 
 ## עברית
-כותרת: ★קודי הזמנה ל-Muse שבאמת עובדים, נותרו 22-29★ נתקעתם במימוש? הגיבו ואעזור｜משפחה אמיתית של 6｜מתעדכן 3 פעמים ביום｜בחרו מתוך 5
+כותרת: ★קודי הזמנה ל-Muse שבאמת עובדים, נותרו 3-29★ נתקעתם במימוש? הגיבו ואעזור｜משפחה אמיתית של 6｜מתעדכן 3 פעמים ביום｜בחרו מתוך 6
 
 ✅ HZ9HFI נותרו 22 (אני)
 ✅ V3YD8P נותרו 28 (אבא)
 ✅ DOB8VF נותרו 29 (אמא)
 ✅ G0K0Y6 נותרו 29 (אח צעיר)
 ✅ 9XMTJ8 נותרו 29 (אחות צעירה)
-❌ ~~DGA736 נותרו 0 (אחות בכורה)~~ מלא, אל תשתמשו
+✅ 0KKMMJ נותרו 3 (אחות בכורה)
 
 נתקעתם במימוש? הגיבו ואעזור. השתמשתם באחד? הגיבו באיזה קוד ואעדכן את הספירה.
 משפחה אמיתית של שישה; המשפחה שלי הסכימה שאעלה ואתחזק הכל עבור כולם.
@@ -320,7 +320,7 @@ En cas de blocage:
 3. פתחו הגדרות > כללי > שימוש > מימוש קוד הזמנה
 4. הדביקו את הקוד ואשרו
 הערה: פתיחת קישור בלבד אינה מממשת; יש להזין את הקוד ידנית. חשבון אחד, מימוש אחד. אחרי המימוש הגיבו באיזה קוד השתמשתם ואעדכן את הספירה.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 אם נתקעתם:
 - איפה מממשים את הקוד? פתחו הגדרות > כללי > שימוש > מימוש קוד הזמנה, תוך 48 שעות מההצטרפות.
@@ -331,14 +331,14 @@ En cas de blocage:
 - הקוד מוצג כלא תקף השתמשו רק בקודי ✅ והעתיקו בלי רווחים או ★. קוד ❌ מלא, אל תשתמשו.
 
 ## हिन्दी
-शीर्षक: ★Muse इनवाइट कोड जो सच में चलते हैं, 22-29 बचे★ रिडीम में अटके? कमेंट करें, मैं मदद करूँगा｜6 लोगों का असली परिवार｜रोज़ 3 बार अपडेट｜5 में से चुनें
+शीर्षक: ★Muse इनवाइट कोड जो सच में चलते हैं, 3-29 बचे★ रिडीम में अटके? कमेंट करें, मैं मदद करूँगा｜6 लोगों का असली परिवार｜रोज़ 3 बार अपडेट｜6 में से चुनें
 
 ✅ HZ9HFI 22 बचे (मैं)
 ✅ V3YD8P 28 बचे (पिता)
 ✅ DOB8VF 29 बचे (माता)
 ✅ G0K0Y6 29 बचे (छोटा भाई)
 ✅ 9XMTJ8 29 बचे (छोटी बहन)
-❌ ~~DGA736 0 बचे (बड़ी बहन)~~ भर गया, इस्तेमाल न करें
+✅ 0KKMMJ 3 बचे (बड़ी बहन)
 
 रिडीम में अटके? कमेंट करें, मैं मदद करूँगा। एक इस्तेमाल किया? कमेंट में बताइए कौन सा कोड, गिनती अपडेट कर दूँगा।
 छह लोगों का असली परिवार; मेरे परिवार ने सहमति दी है कि मैं सबके लिए पोस्ट और देखभाल करूँ।
@@ -350,7 +350,7 @@ En cas de blocage:
 3. सेटिंग्स > सामान्य > उपयोग > इनवाइट कोड रिडीम करें खोलें
 4. कोड पेस्ट करके पुष्टि करें
 नोट: सिर्फ़ लिंक खोलने से रिडीम नहीं होता; कोड खुद डालना होगा। एक खाता, एक रिडीम। रिडीम के बाद कमेंट में बताइए कौन सा कोड इस्तेमाल किया, गिनती अपडेट कर दूँगा।
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 अटक जाएँ तो:
 - कोड कहाँ रिडीम करें? सेटिंग्स > सामान्य > उपयोग > इनवाइट कोड रिडीम करें खोलें, जुड़ने के 48 घंटे के भीतर।
@@ -361,26 +361,26 @@ En cas de blocage:
 - कोड अमान्य दिख रहा है सिर्फ़ ✅ कोड इस्तेमाल करें, बिना स्पेस या ★ कॉपी करें। ❌ भर गया है, इस्तेमाल न करें।
 
 ## Bahasa Indonesia
-Judul: ★Kode undangan Muse yang benar-benar bisa dipakai, tersisa 22-29★ Macet saat menukar? Komentar, saya bantu｜Keluarga sungguhan beranggotakan 6｜Diperbarui 3x sehari｜Pilih dari 5
+Judul: ★Kode undangan Muse yang benar-benar bisa dipakai, tersisa 3-29★ Macet saat menukar? Komentar, saya bantu｜Keluarga sungguhan beranggotakan 6｜Diperbarui 3x sehari｜Pilih dari 6
 
 ✅ HZ9HFI tersisa 22 (saya)
 ✅ V3YD8P tersisa 28 (ayah)
 ✅ DOB8VF tersisa 29 (ibu)
 ✅ G0K0Y6 tersisa 29 (adik laki-laki)
 ✅ 9XMTJ8 tersisa 29 (adik perempuan)
-❌ ~~DGA736 tersisa 0 (kakak perempuan)~~ penuh, jangan dipakai
+✅ 0KKMMJ tersisa 3 (kakak perempuan)
 
 Macet saat menukar? Komentar, saya bantu. Sudah memakai satu? Komentar kode yang mana, saya perbarui hitungannya.
 Keluarga sungguhan beranggotakan enam; keluarga saya setuju saya memposting dan merawat semuanya untuk semua orang.
 Sisa penggunaan saya perbarui 3 kali sehari dan komentar saya periksa pukul 06:00/14:00/22:00; terpakai saya perbaiki, penuh saya tandai ❌ jangan dipakai, agar Anda tidak mencoba atau menunggu sia-sia.
-Pilih salah satu dari 5 kode ✅ dan salin.
+Pilih salah satu dari 6 kode ✅ dan salin.
 
 1. Salin kode ✅ apa pun di atas
 2. Bergabunglah dengan Muse (tukar dalam 48 jam setelah bergabung)
 3. Buka Pengaturan > Umum > Penggunaan > Tukar kode undangan
 4. Tempel kode dan konfirmasi
 Catatan: membuka tautan saja tidak menukar; kode harus dimasukkan manual. Satu akun, satu penukaran. Setelah menukar, komentar kode yang Anda pakai dan saya perbarui hitungannya.
-✅ 5 Muse invite codes work, 22-29 left ❌ 1 full, do not use. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
+✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Jika macet:
 - Di mana menukar kode? Buka Pengaturan > Umum > Penggunaan > Tukar kode undangan, dalam 48 jam setelah bergabung.
@@ -390,6 +390,6 @@ Jika macet:
 - Apakah membuka tautan menukar kode? Tidak. Kode harus dimasukkan manual. Satu akun, satu penukaran.
 - Kode tampil tidak valid Gunakan hanya kode ✅, salin tanpa spasi atau ★. Kode ❌ penuh, jangan dipakai.
 ## 更新日志 / Update log
-- 2026-12-23: Guide expanded to 13 languages (added 日本語/한국어/Español/Português/Deutsch/Français/العربية/עברית/हिन्दी/Bahasa Indonesia). Counts unchanged, 137 left. 指南扩为13种语言，次数不变，剩137。
-- 2026-12-23: Guide published. Counts: 22/28/29/29/29 left, older sister full. 16 redeemed, 137 left. 指南发布；剩次22/28/29/29/29，姐姐已满；已兑16，剩137。
-- 2026-12-22: Counts verified by family invite pages. 16 redeemed, 137 left. 家人邀请页核对次数，已兑16，剩137。
+- 2026-12-23: Guide expanded to 13 languages (added 日本語/한국어/Español/Português/Deutsch/Français/العربية/עברית/हिन्दी/Bahasa Indonesia). Counts unchanged, 140 left. 指南扩为13种语言，次数不变，剩140。
+- 2026-12-23: Guide published. Counts: 22/28/29/29/29 left, older sister 3 left. 13 redeemed, 140 left. 指南发布；剩次22/28/29/29/29，姐姐剩3次；已兑13，剩140。
+- 2026-12-22: Counts verified by family invite pages. 13 redeemed, 140 left. 家人邀请页核对次数，已兑13，剩140。

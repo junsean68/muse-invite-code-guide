@@ -1,27 +1,33 @@
 # Muse Invite Code Redeem Guide｜Muse邀请码兑换指南｜Muse邀請碼兌換指南
 
+**Muse invite code not working? Where to redeem (app & web), missing entry and error fixes — 6 working codes, 140 left. 邀请码在哪兑换、找不到入口、报错怎么办。**
+
 Updated: 2026-12-25 (Asia/Shanghai) · 13 redeemed, 140 left · 已兑13次，剩140次
 
 Guide: https://junsean68.github.io/muse-invite-code-guide/ · 13 languages: English / 简体中文 / 繁體中文 / 日本語 / 한국어 / Español / Português / Deutsch / Français / العربية / עברית / हिन्दी / Bahasa Indonesia
 
 ## Codes at a glance / 首屏码表（合计剩140次 · 140 left in total）
 
-| Code 码 | Left 剩次 | Who 谁 |
-|---|---|---|
-| ✅ HZ9HFI | 22 | me 我本人 |
-| ✅ V3YD8P | 28 | dad 爸爸 |
-| ✅ DOB8VF | 29 | mom 妈妈 |
-| ✅ G0K0Y6 | 29 | brother 弟弟 |
-| ✅ 9XMTJ8 | 29 | younger sister 妹妹 |
-| ✅ 0KKMMJ | 3 | older sister 姐姐 |
+| ✓ | Code 码 (copy this only 只复制这一格) | Left 剩次 | Who 谁 |
+|---|---|---|---|
+| ✅ | `HZ9HFI` | 22 | me 我本人 |
+| ✅ | `V3YD8P` | 28 | dad 爸爸 |
+| ✅ | `DOB8VF` | 29 | mom 妈妈 |
+| ✅ | `G0K0Y6` | 29 | brother 弟弟 |
+| ✅ | `9XMTJ8` | 29 | younger sister 妹妹 |
+| ✅ | `0KKMMJ` | 3 | older sister 姐姐 (0 = digit zero, not letter O；0 是数字零) |
 
-App path / 应用内路径: Settings > General > Usage > Redeem invite code（设置＞通用＞用量＞兑换邀请码）, within 48 hours of joining / 加入后48小时内。Opening a link does not redeem; enter the code manually. 打开链接不算兑换，必须手动填码。
+**Save a code before you sign up** — the 48-hour window starts when you join, so redeem right after joining. **先存码再注册**：48 小时从建号起算，加入后立刻兑换。
+
+Mobile app / 手机 App: Settings > Redeem referral code（设置＞兑换推荐码）, only in the first 48 hours after joining / 只在加入后48小时内。
+Web / 网页 muse.ai: Settings > General > Usage > Redeem invite code（设置＞通用＞用量＞兑换邀请码）。
+Opening a link does not redeem; enter the code manually. 打开链接不算兑换，必须手动填码。
 
 Disclosure / 利益披露: when you redeem, you and the inviter each get 1 billion tokens, so my family benefits too; you pay me nothing. 你兑换成功后，你和邀请人双方各得10亿词元，我的家人也会受益；不用付费给我。
 
 ## 中文版
 标题：★Muse邀请码真可用剩3-29次★兑换卡住留言我帮看｜一家六口真人｜每日3次维护｜6码任选
-副标题（正文首行，非短字段）：兑换指南：找不到入口/年龄验证卡住怎么办
+副标题：兑换指南：找不到入口/年龄验证卡住怎么办
 
 ✅ ★ HZ9HFI 剩22次（我本人）
 ✅ ★ V3YD8P 剩28次（爸爸）
@@ -36,13 +42,13 @@ Disclosure / 利益披露: when you redeem, you and the inviter each get 1 billi
 
 兑换步骤：
 1. 任选上面一个✅码复制
-2. 注册加入 Muse，加入后48小时内兑换，超时入口消失
-3. 打开 设置＞通用＞用量＞兑换邀请码
+2. 先存码再注册：48小时从建号起算，加入后立刻兑换，超时入口消失（姐姐 0KKMMJ 的 0 是数字零，不是字母 O）
+3. 手机 App：打开 Settings > Redeem referral code（设置＞兑换推荐码，加入后48小时内）；或网页 muse.ai：打开 Settings > General > Usage > Redeem invite code（设置＞通用＞用量＞兑换邀请码）
 4. 粘贴邀请码，点确认，双方各得10亿词元
 注意：打开邀请链接不算兑换，必须手动填码；一个账号只能兑换一次。
 
 卡住怎么办：
-- 找不到兑换入口：先确认在加入后48小时内；更新App；网页端在设置＞通用＞用量。入口不见多半已超时或已兑过。
+- 找不到兑换入口：手机 App 入口是 Settings > Redeem referral code，只在加入后48小时内出现；网页 muse.ai 入口是 Settings > General > Usage > Redeem invite code。先确认没超时、更新App；入口不见多半已超时或已兑过。
 - 年龄/信用卡验证卡住：按页面要求完成本人验证，不要借用他人证件；验证未过时兑换入口可能不出现，先完成验证再在48小时内兑换。无法通过时留言说明卡在哪一步，我帮你看。
 - 显示地区未开放/候补：确认账号地区与所在地区一致、未用与地区不符的网络出口；候补页无兑换入口，只能等开放或换已开放地区账号路径，留言我帮你判断。
 - 码显示无效：先看上面次数行，❌已满勿用；✅码复制时不要带空格和★。
@@ -52,7 +58,7 @@ Family of 6 Muse invite codes, pick any ✅ code, older sister ✅ 3 left, updat
 
 ## English version
 Title: ★Muse Invite Codes That Work, 3-29 Left★ Stuck? Comment, I'll Help｜Real Family of 6｜Updated 3x Daily｜Pick Any
-Subtitle (first body line, not a short field): Redeem guide: missing entry / age verification fixes
+Subtitle: Redeem guide: missing entry / age verification fixes
 
 ✅ ★ HZ9HFI 22 left (me)
 ✅ ★ V3YD8P 28 left (dad)
@@ -67,13 +73,13 @@ A real family of six sharing with consent, posted and maintained by me. Updated 
 
 Steps:
 1. Copy any ✅ code above
-2. Join Muse and redeem within 48 hours of joining
-3. Open Settings > General > Usage > Redeem invite code
+2. Save the code before you sign up: the 48 hours start when you join, so redeem right after joining (in 0KKMMJ, 0 is the digit zero, not the letter O)
+3. Mobile app: open Settings > Redeem referral code (first 48 hours after joining). Or on the web at muse.ai: open Settings > General > Usage > Redeem invite code
 4. Paste the code and confirm; both sides get 1 billion tokens
 Note: opening a link does not redeem it; enter the code manually. One account, one redemption.
 
 Stuck?
-- No redeem entry: check you are within 48 hours of joining, update the app, try web Settings > General > Usage. A missing entry usually means expired or already redeemed.
+- No redeem entry: in the mobile app it is Settings > Redeem referral code, only in the first 48 hours after joining; on the web at muse.ai it is Settings > General > Usage > Redeem invite code. Check the window, update the app; a missing entry usually means expired or already redeemed.
 - Age/card verification: complete verification as yourself; the redeem entry may not appear until it passes. Comment with the exact step and I'll help.
 - Region not available / waitlist: make sure account region matches where you are; the waitlist page has no redeem entry. Comment and I'll help you check.
 - Invalid code: use a ✅ code only, copy without spaces or ★.
@@ -82,7 +88,7 @@ Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll up
 
 ## 繁體中文版（台灣）
 標題：★Muse邀請碼真可用剩3-29次★兌換卡住留言我幫看｜一家六口真人｜每日3次維護｜6碼任選
-副標題（正文首行，非短欄位）：兌換指南：找不到入口/年齡驗證卡住怎麼辦
+副標題：兌換指南：找不到入口/年齡驗證卡住怎麼辦
 
 ✅ ★ HZ9HFI 剩22次（我本人）
 ✅ ★ V3YD8P 剩28次（爸爸）
@@ -97,13 +103,13 @@ Stuck redeeming? Comment and I'll help. Used one? Tell me which code and I'll up
 
 兌換步驟：
 1. 任選上面一個✅碼複製
-2. 註冊加入 Muse，加入後48小時內兌換，逾時入口消失
-3. 打開 設定＞一般＞用量＞兌換邀請碼
+2. 先存碼再註冊：48小時從建號起算，加入後立刻兌換，逾時入口消失（姐姐 0KKMMJ 的 0 是數字零，不是字母 O）
+3. 手機 App：打開 Settings > Redeem referral code（設定＞兌換推介代碼，加入後48小時內）；或網頁 muse.ai：打開 Settings > General > Usage > Redeem invite code（設定＞一般＞用量＞兌換邀請碼）
 4. 貼上邀請碼，點確認，雙方各得10億詞元
 注意：打開邀請連結不算兌換，必須手動填碼；一個帳號只能兌換一次。
 
 卡住怎麼辦：
-- 找不到兌換入口：先確認在加入後48小時內；更新App；網頁版在設定＞一般＞用量。入口不見多半已逾時或已兌過。
+- 找不到兌換入口：手機 App 入口是 Settings > Redeem referral code，只在加入後48小時內出現；網頁 muse.ai 入口是 Settings > General > Usage > Redeem invite code。先確認沒逾時、更新App；入口不見多半已逾時或已兌過。
 - 年齡/信用卡驗證卡住：按頁面要求完成本人驗證，不要借用他人證件；驗證未過時兌換入口可能不出現。留言說明卡在哪一步，我幫你看。
 - 顯示地區未開放/候補：確認帳號地區與所在地區一致；候補頁無兌換入口。留言我幫你判斷。
 - 碼顯示無效：只用✅碼，複製不要帶空格和★。
@@ -130,13 +136,13 @@ Family of 6 Muse invite codes, pick any ✅ code, older sister ✅ 3 left, updat
 
 1. 上の✅コードをどれか1つコピー
 2. Muse に登録（加入後48時間以内に交換）
-3. 設定＞一般＞使用量＞招待コードを使う を開く
+3. スマホアプリ：Settings > Redeem referral code を開く（加入後48時間以内）。ウェブ版 muse.ai：Settings > General > Usage > Redeem invite code を開く
 4. コードを貼り付けて確認
 注意：リンクを開くだけでは交換になりません。手動でコードを入力してください。1アカウント1回までです。交換したら使ったコードをコメントしてください、回数を更新します。
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 困ったとき:
-- 招待コードはどこで交換しますか？ 設定＞一般＞使用量＞招待コードを使う を開き、加入後48時間以内に交換してください。
+- 招待コードはどこで交換しますか？ スマホアプリは Settings > Redeem referral code（加入後48時間以内）、ウェブ版 muse.ai は Settings > General > Usage > Redeem invite code を開いてください。
 - 交換入口が見つかりません 加入後48時間以内か確認し、アプリを更新してください。ウェブ版は設定＞一般＞使用量です。入口がない場合は期限切れか交換済みのことが多いです。
 - 年齢・カード認証で止まります 本人の情報で認証を完了してください。他人の書類は使わないでください。認証が終わるまで交換入口が出ないことがあります。
 - 地域未開放・順番待ちと表示されます アカウント地域と現在の地域が一致するか確認してください。順番待ちページには交換入口がありません。
@@ -162,13 +168,13 @@ Family of 6 Muse invite codes, pick any ✅ code, older sister ✅ 3 left, updat
 
 1. 위 ✅ 코드 중 하나 복사
 2. Muse 가입 (가입 후 48시간 이내 교환)
-3. 설정 > 일반 > 사용량 > 초대 코드 교환 열기
+3. 모바일 앱: Settings > Redeem referral code 열기 (가입 후 48시간 이내). 웹 muse.ai: Settings > General > Usage > Redeem invite code 열기
 4. 코드 붙여넣고 확인
 주의: 링크를 여는 것만으로는 교환되지 않습니다. 직접 코드를 입력해야 하며, 계정당 한 번만 가능합니다. 교환 후 사용한 코드를 댓글로 알려 주세요, 횟수를 업데이트하겠습니다.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 막혔을 때:
-- 초대 코드는 어디서 교환하나요? 설정 > 일반 > 사용량 > 초대 코드 교환을 열고 가입 후 48시간 이내에 교환하세요.
+- 초대 코드는 어디서 교환하나요? 모바일 앱은 Settings > Redeem referral code (가입 후 48시간 이내), 웹 muse.ai는 Settings > General > Usage > Redeem invite code를 여세요.
 - 교환 입구가 보이지 않습니다 가입 후 48시간 이내인지 확인하고 앱을 업데이트하세요. 웹에서는 설정 > 일반 > 사용량입니다. 입구가 없으면 기간이 지났거나 이미 교환한 경우가 많습니다.
 - 연령·카드 인증에서 막힙니다 본인 정보로 인증을 완료하세요. 다른 사람 서류는 사용하지 마세요. 인증이 끝나기 전에는 교환 입구가 나타나지 않을 수 있습니다.
 - 지역 미개방·대기 명단으로 표시됩니다 계정 지역과 현재 지역이 일치하는지 확인하세요. 대기 페이지에는 교환 입구가 없습니다.
@@ -194,13 +200,13 @@ Elige cualquiera de los 6 códigos ✅ y cópialo.
 
 1. Copia cualquier código ✅ de arriba
 2. Únete a Muse (canjea dentro de las 48 horas de unirte)
-3. Abre Ajustes > General > Uso > Canjear código de invitación
+3. App móvil: abre Settings > Redeem referral code (primeras 48 horas tras unirte). Web muse.ai: abre Settings > General > Usage > Redeem invite code
 4. Pega el código y confirma
 Nota: abrir un enlace no lo canjea; debes introducir el código manualmente. Una cuenta, un canje. Tras canjear, comenta qué código usaste y actualizo el conteo.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Si te atascas:
-- ¿Dónde canjeo el código? Abre Ajustes > General > Uso > Canjear código de invitación, dentro de las 48 horas de unirte.
+- ¿Dónde canjeo el código? En la app móvil: Settings > Redeem referral code (primeras 48 horas tras unirte). En la web muse.ai: Settings > General > Usage > Redeem invite code.
 - No encuentro la opción de canje Comprueba que estás dentro de las 48 horas, actualiza la app; en web está en Ajustes > General > Uso. Si no aparece, suele haber vencido o ya se canjeó.
 - Me atasco en la verificación de edad/tarjeta Completa la verificación con tus propios datos, no uses documentos de otra persona; la opción de canje puede no aparecer hasta terminarla.
 - Dice región no disponible / lista de espera Comprueba que la región de la cuenta coincide con donde estás; la página de espera no tiene opción de canje.
@@ -226,13 +232,13 @@ Escolha qualquer um dos 6 códigos ✅ e copie.
 
 1. Copie qualquer código ✅ acima
 2. Entre no Muse (resgate em até 48 horas após entrar)
-3. Abra Configurações > Geral > Uso > Resgatar código de convite
+3. App móvel: abra Settings > Redeem referral code (primeiras 48 horas após entrar). Web muse.ai: abra Settings > General > Usage > Redeem invite code
 4. Cole o código e confirme
 Nota: abrir um link não resgata; é preciso inserir o código manualmente. Uma conta, um resgate. Depois de resgatar, comente qual código usou e atualizo a contagem.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Se travar:
-- Onde resgato o código? Abra Configurações > Geral > Uso > Resgatar código de convite, em até 48 horas após entrar.
+- Onde resgato o código? No app móvel: Settings > Redeem referral code (primeiras 48 horas após entrar). Na web muse.ai: Settings > General > Usage > Redeem invite code.
 - Não encontro a opção de resgate Confira se está dentro das 48 horas, atualize o app; na web fica em Configurações > Geral > Uso. Se não aparece, geralmente venceu ou já foi resgatado.
 - Travei na verificação de idade/cartão Conclua a verificação com seus próprios dados, não use documentos de outra pessoa; a opção de resgate pode não aparecer até terminar.
 - Mostra região indisponível / lista de espera Confira se a região da conta coincide com onde você está; a página de espera não tem opção de resgate.
@@ -258,13 +264,13 @@ Wähle einen der 6 ✅ Codes und kopiere ihn.
 
 1. Kopiere einen ✅ Code oben
 2. Tritt Muse bei (innerhalb von 48 Stunden nach dem Beitritt einlösen)
-3. Öffne Einstellungen > Allgemein > Nutzung > Einladungscode einlösen
+3. Mobile App: Settings > Redeem referral code öffnen (erste 48 Stunden nach dem Beitritt). Web muse.ai: Settings > General > Usage > Redeem invite code öffnen
 4. Code einfügen und bestätigen
 Hinweis: Ein Link allein löst nichts ein; der Code muss manuell eingegeben werden. Ein Konto, eine Einlösung. Kommentiere nach dem Einlösen, welchen Code du benutzt hast, und ich aktualisiere die Zahl.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Wenn es hakt:
-- Wo löse ich den Code ein? Öffne Einstellungen > Allgemein > Nutzung > Einladungscode einlösen, innerhalb von 48 Stunden nach dem Beitritt.
+- Wo löse ich den Code ein? Mobile App: Settings > Redeem referral code (erste 48 Stunden nach dem Beitritt). Web muse.ai: Settings > General > Usage > Redeem invite code.
 - Ich finde den Einlöse-Eintrag nicht Prüfe, ob du innerhalb der 48 Stunden bist, aktualisiere die App; im Web unter Einstellungen > Allgemein > Nutzung. Fehlt der Eintrag, ist die Frist meist abgelaufen oder schon eingelöst.
 - Ich hänge bei Alters-/Kartenprüfung fest Schließe die Prüfung mit deinen eigenen Angaben ab, keine fremden Dokumente; der Einlöse-Eintrag erscheint evtl. erst danach.
 - Region nicht verfügbar / Warteliste Prüfe, ob die Kontoregion mit deinem Standort übereinstimmt; die Wartelistenseite hat keinen Einlöse-Eintrag.
@@ -290,13 +296,13 @@ Choisissez l'un des 6 codes ✅ et copiez-le.
 
 1. Copiez un code ✅ ci-dessus
 2. Rejoignez Muse (échange sous 48 heures après l'inscription)
-3. Ouvrez Réglages > Général > Utilisation > Échanger un code d'invitation
+3. App mobile : ouvrez Settings > Redeem referral code (48 premières heures après l'inscription). Web muse.ai : ouvrez Settings > General > Usage > Redeem invite code
 4. Collez le code et confirmez
 Note : ouvrir un lien n'échange rien ; il faut saisir le code manuellement. Un compte, un échange. Après l'échange, commentez le code utilisé et je mets à jour le compteur.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 En cas de blocage:
-- Où échanger le code ? Ouvrez Réglages > Général > Utilisation > Échanger un code d'invitation, sous 48 heures après l'inscription.
+- Où échanger le code ? App mobile : Settings > Redeem referral code (48 premières heures après l'inscription). Web muse.ai : Settings > General > Usage > Redeem invite code.
 - Je ne trouve pas l'option d'échange Vérifiez le délai de 48 heures, mettez l'app à jour ; sur le web, Réglages > Général > Utilisation. Absente, elle a souvent expiré ou déjà été échangée.
 - Bloqué à la vérification d'âge/carte Terminez la vérification avec vos propres informations, sans document d'autrui ; l'option peut n'apparaître qu'après.
 - Région non disponible / liste d'attente Vérifiez que la région du compte correspond à votre lieu ; la page d'attente n'a pas d'option d'échange.
@@ -322,13 +328,13 @@ En cas de blocage:
 
 1. انسخ أي رمز ✅ أعلاه
 2. انضم إلى Muse (الاسترداد خلال 48 ساعة من الانضمام)
-3. افتح الإعدادات > عام > الاستخدام > استرداد رمز الدعوة
+3. تطبيق الهاتف: افتح Settings > Redeem referral code (أول 48 ساعة بعد الانضمام). الويب muse.ai: افتح Settings > General > Usage > Redeem invite code
 4. الصق الرمز وأكّد
 ملاحظة: فتح الرابط وحده لا يسترد؛ يجب إدخال الرمز يدويًا. حساب واحد، استرداد واحد. بعد الاسترداد علّق أيّ رمز استخدمت وسأحدّث العدد.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 إذا علقت:
-- أين أسترد الرمز؟ افتح الإعدادات > عام > الاستخدام > استرداد رمز الدعوة، خلال 48 ساعة من الانضمام.
+- أين أسترد الرمز؟ في تطبيق الهاتف: Settings > Redeem referral code (أول 48 ساعة بعد الانضمام). على الويب muse.ai: Settings > General > Usage > Redeem invite code.
 - لا أجد خيار الاسترداد تأكد أنك ضمن 48 ساعة وحدّث التطبيق؛ على الويب في الإعدادات > عام > الاستخدام. غيابه يعني غالبًا انتهاء المهلة أو الاسترداد سابقًا.
 - علقت في تحقق العمر/البطاقة أكمل التحقق ببياناتك أنت، لا تستخدم مستندات غيرك؛ قد لا يظهر خيار الاسترداد قبل إتمامه.
 - يظهر أن المنطقة غير متاحة / قائمة انتظار تأكد أن منطقة الحساب تطابق مكانك؛ صفحة الانتظار لا تحتوي خيار استرداد.
@@ -354,13 +360,13 @@ En cas de blocage:
 
 1. העתיקו קוד ✅ כלשהו למעלה
 2. הצטרפו ל-Muse (מימוש תוך 48 שעות מההצטרפות)
-3. פתחו הגדרות > כללי > שימוש > מימוש קוד הזמנה
+3. אפליקציית מובייל: פתחו Settings > Redeem referral code (48 השעות הראשונות מההצטרפות). באתר muse.ai: פתחו Settings > General > Usage > Redeem invite code
 4. הדביקו את הקוד ואשרו
 הערה: פתיחת קישור בלבד אינה מממשת; יש להזין את הקוד ידנית. חשבון אחד, מימוש אחד. אחרי המימוש הגיבו באיזה קוד השתמשתם ואעדכן את הספירה.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 אם נתקעתם:
-- איפה מממשים את הקוד? פתחו הגדרות > כללי > שימוש > מימוש קוד הזמנה, תוך 48 שעות מההצטרפות.
+- איפה מממשים את הקוד? באפליקציית המובייל: Settings > Redeem referral code (48 השעות הראשונות מההצטרפות). באתר muse.ai: Settings > General > Usage > Redeem invite code.
 - לא מוצאים את אפשרות המימוש בדקו שאתם בתוך 48 שעות ועדכנו את האפליקציה; באתר: הגדרות > כללי > שימוש. אם האפשרות חסרה, לרוב פג התוקף או כבר מומש.
 - נתקענו באימות גיל/כרטיס השלימו אימות בפרטים שלכם, בלי מסמכים של אחרים; אפשרות המימוש עשויה להופיע רק אחרי האימות.
 - מוצג אזור לא זמין / רשימת המתנה בדקו שאזור החשבון תואם למקומכם; בדף ההמתנה אין אפשרות מימוש.
@@ -386,13 +392,13 @@ En cas de blocage:
 
 1. ऊपर का कोई ✅ कोड कॉपी करें
 2. Muse से जुड़ें (जुड़ने के 48 घंटे के भीतर रिडीम करें)
-3. सेटिंग्स > सामान्य > उपयोग > इनवाइट कोड रिडीम करें खोलें
+3. मोबाइल ऐप: Settings > Redeem referral code खोलें (जुड़ने के पहले 48 घंटे)। वेब muse.ai: Settings > General > Usage > Redeem invite code खोलें
 4. कोड पेस्ट करके पुष्टि करें
 नोट: सिर्फ़ लिंक खोलने से रिडीम नहीं होता; कोड खुद डालना होगा। एक खाता, एक रिडीम। रिडीम के बाद कमेंट में बताइए कौन सा कोड इस्तेमाल किया, गिनती अपडेट कर दूँगा।
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 अटक जाएँ तो:
-- कोड कहाँ रिडीम करें? सेटिंग्स > सामान्य > उपयोग > इनवाइट कोड रिडीम करें खोलें, जुड़ने के 48 घंटे के भीतर।
+- कोड कहाँ रिडीम करें? मोबाइल ऐप में: Settings > Redeem referral code (जुड़ने के पहले 48 घंटे)। वेब muse.ai पर: Settings > General > Usage > Redeem invite code।
 - रिडीम का विकल्प नहीं मिल रहा जाँचें कि 48 घंटे के भीतर हैं, ऐप अपडेट करें; वेब पर सेटिंग्स > सामान्य > उपयोग में है। विकल्प न दिखे तो अक्सर समय निकल गया या पहले रिडीम हो चुका है।
 - उम्र/कार्ड सत्यापन में अटके हैं अपनी ही जानकारी से सत्यापन पूरा करें, किसी और के दस्तावेज़ न इस्तेमाल करें; सत्यापन से पहले रिडीम विकल्प नहीं दिख सकता।
 - क्षेत्र उपलब्ध नहीं / प्रतीक्षा सूची दिख रहा है जाँचें कि खाते का क्षेत्र आपके स्थान से मेल खाता है; प्रतीक्षा पेज पर रिडीम विकल्प नहीं होता।
@@ -418,13 +424,13 @@ Pilih salah satu dari 6 kode ✅ dan salin.
 
 1. Salin kode ✅ apa pun di atas
 2. Bergabunglah dengan Muse (tukar dalam 48 jam setelah bergabung)
-3. Buka Pengaturan > Umum > Penggunaan > Tukar kode undangan
+3. Aplikasi seluler: buka Settings > Redeem referral code (48 jam pertama setelah bergabung). Web muse.ai: buka Settings > General > Usage > Redeem invite code
 4. Tempel kode dan konfirmasi
 Catatan: membuka tautan saja tidak menukar; kode harus dimasukkan manual. Satu akun, satu penukaran. Setelah menukar, komentar kode yang Anda pakai dan saya perbarui hitungannya.
 ✅ 6 Muse invite codes work, 3-29 left. Stuck redeeming? Comment, I'll help. Real family of 6, updated 3x daily, pick any.
 
 Jika macet:
-- Di mana menukar kode? Buka Pengaturan > Umum > Penggunaan > Tukar kode undangan, dalam 48 jam setelah bergabung.
+- Di mana menukar kode? Di aplikasi seluler: Settings > Redeem referral code (48 jam pertama setelah bergabung). Di web muse.ai: Settings > General > Usage > Redeem invite code.
 - Tidak menemukan opsi penukaran Periksa masih dalam 48 jam, perbarui aplikasi; di web ada di Pengaturan > Umum > Penggunaan. Jika tidak muncul, biasanya sudah lewat batas atau sudah ditukar.
 - Macet di verifikasi usia/kartu Selesaikan verifikasi dengan data Anda sendiri, jangan pakai dokumen orang lain; opsi penukaran mungkin baru muncul setelahnya.
 - Wilayah tidak tersedia / daftar tunggu Periksa wilayah akun sesuai dengan lokasi Anda; halaman tunggu tidak punya opsi penukaran.
@@ -432,13 +438,36 @@ Jika macet:
 - Kode tampil tidak valid Gunakan hanya kode ✅, salin tanpa spasi atau ★. Kode ❌ penuh, jangan dipakai.
 
 ## FAQ / 常见问题
-- Where do I redeem? Settings > General > Usage > Redeem invite code, within 48 hours of joining. 邀请码在哪兑换？设置＞通用＞用量＞兑换邀请码，加入后48小时内。
+- Where do I redeem? Mobile app: Settings > Redeem referral code (first 48 hours after joining). Web muse.ai: Settings > General > Usage > Redeem invite code. 邀请码在哪兑换？手机 App：Settings > Redeem referral code（加入后48小时内）；网页 muse.ai：Settings > General > Usage > Redeem invite code。先存码再注册。
 - Does opening a link redeem it? No, enter the code manually; one account, one redemption. 打开链接算兑换吗？不算，必须手动填码；一个账号只能兑换一次。
 - Who benefits? Both sides: you and the inviter each get 1 billion tokens. My family benefits too; you pay me nothing. 谁受益？双方各得10亿词元，我的家人也会受益；不用付费给我。
 - How many are left? 140 in total: 22/28/29/29/29, older sister 0KKMMJ 3 left. 还剩多少？合计140次：22/28/29/29/29，姐姐0KKMMJ剩3次。
 - No entry / verification stuck / region waitlist / invalid code? See your language section above; comment where you are stuck and I'll help. 找不到入口/验证卡住/地区候补/码无效？看上面你的语言段，留言卡在哪一步，我帮你看。
 
+### Error messages: what they mean
+- **invalid code**: Check the copy: no spaces, no ✅/★, and 0 is the digit zero (older sister 0KKMMJ starts with zero, not the letter O). Try another ✅ code above.
+- **used up or revoked**: That code has no uses left or was revoked. Pick another ✅ code above (140 left in total).
+- **already redeemed**: This account already redeemed a code once. One account, one redemption; a second code cannot be added.
+- **expired redemption window**: The mobile entry is only available in the first 48 hours after joining. Save a code before you sign up, then redeem right after joining.
+- **too many attempts**: Stop retrying for a while, then enter one ✅ code carefully in a single try.
+- **temporary failure**: Wait and try once more later; a pending result is not a confirmed redemption.
+### 错误对照：报错分别是什么意思
+- **invalid（码无效）**: 检查复制：不要带空格、✅、★；0 是数字零（姐姐 0KKMMJ 开头是零，不是字母 O）。换上面另一个 ✅ 码试。
+- **used up or revoked（已用完或已撤销）**: 这个码次数已用完或已被撤销，换上面另一个 ✅ 码（合计剩 140 次）。
+- **already redeemed（已兑换过）**: 这个账号已经兑换过一次；一个账号只能兑换一次，不能再加第二个码。
+- **expired window（兑换窗口已过期）**: 手机 App 入口只在加入后 48 小时内可用。先存码再注册，加入后立刻兑换。
+- **too many attempts（尝试次数过多）**: 先停一停，不要连续重试；稍后把一个 ✅ 码仔细填一次。
+- **temporary failure（临时失败）**: 等一会儿再试一次；处理中不等于兑换成功。
+### 錯誤對照：報錯分別是什麼意思
+- **invalid（碼無效）**: 檢查複製：不要帶空格、✅、★；0 是數字零（姐姐 0KKMMJ 開頭是零，不是字母 O）。換上面另一個 ✅ 碼試。
+- **used up or revoked（已用完或已撤銷）**: 這個碼次數已用完或已被撤銷，換上面另一個 ✅ 碼（合計剩 140 次）。
+- **already redeemed（已兌換過）**: 這個帳號已經兌換過一次；一個帳號只能兌換一次，不能再加第二個碼。
+- **expired window（兌換窗口已過期）**: 手機 App 入口只在加入後 48 小時內可用。先存碼再註冊，加入後立刻兌換。
+- **too many attempts（嘗試次數過多）**: 先停一停，不要連續重試；稍後把一個 ✅ 碼仔細填一次。
+- **temporary failure（臨時失敗）**: 等一會兒再試一次；處理中不等於兌換成功。
+
 ## 更新日志 / Update log
+- 2026-12-25 (P0 correction): Fixed redeem paths everywhere — mobile app Settings > Redeem referral code (first 48 hours after joining) vs web muse.ai Settings > General > Usage > Redeem invite code; the web path was previously mislabeled as the app path. Search-style title, ✅ moved out of the copy area, 0 in 0KKMMJ noted as digit zero, save-code-before-signup note, error-message table (EN/简/繁). Counts unchanged: 22/28/29/29/29, older sister 0KKMMJ 3 left, 140 left. 2026-12-25（P0 修正）：全量修正兑换路径——手机 App 为 Settings > Redeem referral code（加入后 48 小时内），网页 muse.ai 为 Settings > General > Usage > Redeem invite code；此前把网页路径误标为 App 路径。标题改搜索句式、✅ 移出复制区、注明 0KKMMJ 的 0 是数字零、先存码再注册、补错误对照表（英/简/繁）。次数不变：22/28/29/29/29，姐姐 0KKMMJ 剩 3 次，合计剩 140 次。
 - 2026-12-25: First-screen code table, App path, per-language totals (140) and benefit disclosure, FAQ, sitemap.xml, robots.txt, expanded llms.txt. Counts unchanged: 22/28/29/29/29, older sister 0KKMMJ 3 left, 140 left. 首屏码表、应用内路径、逐语种合计140与利益披露、问答、站点地图与爬虫规则补齐；次数不变。
 - 2026-12-23: Guide expanded to 13 languages (added 日本語/한국어/Español/Português/Deutsch/Français/العربية/עברית/हिन्दी/Bahasa Indonesia). Counts unchanged, 140 left. 指南扩为13种语言，次数不变，剩140。
 - 2026-12-23: Guide published. Counts: 22/28/29/29/29 left, older sister 3 left. 13 redeemed, 140 left. 指南发布；剩次22/28/29/29/29，姐姐剩3次；已兑13，剩140。
